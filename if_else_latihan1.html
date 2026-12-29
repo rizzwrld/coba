@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>latihan 1</title>
+</head>
+<body>
+    <h2>Menghitung nilai rata-rata mahasiswa</h2>
+
+    <span>masukkan nilai matematika 1</span>
+    <input type="number" id="mat"/>
+    <br><br>
+
+    <span>masukkan nilai bhs inggris</span>
+    <input type="number" id="bing"/>
+    <br><br>
+
+    <span>masukkan nilai bhs indonesia</span>
+    <input type="number" id="bind"/>
+    <br><br>
+
+    <span>masukkan nilai alpro 1</span>
+    <input type="number" id="alpro"/>
+    <br><br>
+
+    <span>masukkan nilai pit</span>
+    <input type="number" id="pti"/>
+    <br><br>
+    
+     <button id="tambah" onclick="menghitung()">Hitung nilai</button>
+
+     <div id="hasil"></div>
+
+     <script>
+        function menghitung()
+        {
+            let m = parseFloat(document.getElementById("mat").value);
+            let bi = parseFloat(document.getElementById("bing").value);
+            let bin = parseFloat(document.getElementById("bind").value);
+            let al = parseFloat(document.getElementById("alpro").value);
+            let p = parseFloat(document.getElementById("pti").value);
+
+            let rata = parseFloat((m + bi + bin + al + p) / 5);
+
+            if (rata >= 60) {
+                 document.getElementById("hasil").innerHTML = "--LULUS-- dengan nilai rata-rata mahasiswa : " + rata;
+            }
+            else {
+                 document.getElementById("hasil").innerHTML = "--TIDAK LULUS-- dengan nilai rata-rata mahasiswa : " + rata;
+            }
+        }
+     </script>
+</body>
+</html>
